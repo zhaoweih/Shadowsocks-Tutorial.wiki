@@ -7,5 +7,3 @@
 ## 加速shadowsocks
 1. [给小白的kcptun加速shadowsocks教程](https://github.com/zhaoweih/Shadowsocks-Tutorial/blob/master/kcptun_shadowsocks_tutorial.md)
 2. [给小白的利用iptables国内VPS中转加速shadowsocks教程](https://github.com/zhaoweih/Shadowsocks-Tutorial/blob/master/iptables_shadowsocks.md)
-## PAC规则文件
-1. [给小白的PAC规则替换教程](https://github.com/zhaoweih/Shadowsocks-Tutorial/blob/master/pac_shadowsocks_tutorial.md)
